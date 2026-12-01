@@ -1,0 +1,72 @@
+{
+  "id": "atlantic-eastern-pacific-hurricane-seasons-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "大西洋與東太平洋的颶風季對照",
+  "titleEn": "Hurricane season ends with two different pictures",
+  "source": {
+    "outlet": "NOAA",
+    "title": "Hurricane season wrap-up: El Nino fueled record number of Pacific storms but calmed Atlantic",
+    "url": "https://www.noaa.gov/news-release/hurricane-season-wrap-up-el-nino-fueled-record-number-of-pacific-storms-but-calmed-atlantic",
+    "publishedAt": "2026-11-24",
+    "accessedAt": "2026-12-01",
+    "eventDate": "2026-11-30",
+    "rewrittenAt": "2026-12-01"
+  },
+  "background": "可接著讀本篇，也能獨立閱讀。目標是對照兩地的數字與各自的平均值，分辨統計截止日和正式季末。NOAA 在 11 月 24 日發布這組數字，大西洋及東太平洋颶風季在 11 月 30 日正式結束。",
+  "paragraphs": [
+    {
+      "english": "The Atlantic and eastern Pacific hurricane seasons officially ended on November 30, 2026. A report from the U.S. weather agency NOAA, released six days earlier, showed a contrast. By November 24, the Atlantic had seen ten named storms, while the eastern Pacific had seen twenty. A named storm does not have to be a hurricane.",
+      "translation": "大西洋與東太平洋的颶風季於 2026 年 11 月 30 日正式結束。美國國家海洋暨大氣總署（NOAA）提前六天發布的報告顯示兩地有差異。截至 11 月 24 日，大西洋有十個獲命名的風暴，東太平洋則有二十個。風暴獲得命名，不代表它一定達到颶風等級。"
+    },
+    {
+      "english": "The contrast is clearer when each region is compared with its own average. The Atlantic normally has fourteen named storms in a season, so its count was below average. The eastern Pacific normally has fifteen, so its count was above average. The same year looked quiet on one side and busy on the other.",
+      "translation": "把各地的數字和當地平均值相比，差異就更清楚。大西洋一季通常有十四個獲命名的風暴，因此這次低於平均。東太平洋通常有十五個，因此這次高於平均。同一年裡，一邊相對平靜，另一邊則較活躍。"
+    },
+    {
+      "english": "NOAA pointed to a strong El Niño as one reason for the difference. It can change weather patterns over both regions, but not in the same way. The figures describe what NOAA had counted by November 24. They do not tell us how many storms either region will have next year.",
+      "translation": "NOAA 指出，強烈的聖嬰現象是造成差異的因素之一。它會改變兩地的天氣型態，但影響不盡相同。這組數字是 NOAA 截至 11 月 24 日的統計，無法告訴我們兩地下一年各會有多少風暴。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "released",
+      "translation": "發布"
+    },
+    {
+      "english": "contrast",
+      "translation": "對照；差異"
+    },
+    {
+      "english": "named storm",
+      "translation": "獲命名的風暴"
+    },
+    {
+      "english": "average",
+      "translation": "平均值"
+    },
+    {
+      "english": "weather patterns",
+      "translation": "天氣型態"
+    }
+  ],
+  "questions": [
+    {
+      "question": "哪一項是主旨：兩地的風暴季表現不同，還是明年風暴數已能確定？",
+      "answer": "兩地在同一年的風暴季表現不同。最後一段沒有預測明年的確切數量。"
+    },
+    {
+      "question": "第二段為什麼要再加入 14 和 15 這兩個數字？",
+      "answer": "這是兩地各自的平均值，讓讀者判斷 10 低於大西洋平均、20 高於東太平洋平均。"
+    },
+    {
+      "question": "就第二段來看，quiet 是聽不見聲音，還是風暴活動較少？",
+      "answer": "指風暴活動較少。前面的 below average 表示數量低於當地平均。"
+    },
+    {
+      "question": "能把這組數字標成「統計截至 11 月 30 日」嗎？",
+      "answer": "不能。11 月 30 日是正式季末，報告裡這組數字的統計截止日是 11 月 24 日。"
+    }
+  ]
+}
