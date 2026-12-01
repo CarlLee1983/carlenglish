@@ -1,0 +1,72 @@
+{
+  "id": "east-taiwan-railway-centenary-exhibition-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "臺東特展回顧花東鐵路一百年",
+  "titleEn": "Taitung exhibition marks a century of railway travel",
+  "source": {
+    "outlet": "客家委員會",
+    "title": "花東鐵路通車百年　「鐵定有客」特展臺東登場",
+    "url": "https://www.hakka.gov.tw/chhakka/app/data/view?id=25&module=hotnews&serno=a38500d6-91fd-4321-a2f2-ca0c05eabf89",
+    "publishedAt": "2026-11-11",
+    "accessedAt": "2026-12-01",
+    "eventDate": "2026-11-11",
+    "rewrittenAt": "2026-12-01"
+  },
+  "background": "建議先讀本篇。練習用物件與人物例子找主旨，分清 1926 年花東鐵路全線通車與 2026 年 11 月 11 日臺東場開展。客委會新聞也在 11 月 11 日發布。",
+  "paragraphs": [
+    {
+      "english": "An exhibition in Taitung looks back at a hundred years of railway travel in eastern Taiwan. The full line between Hualien and Taitung opened in 1926. The exhibition arrived in Taitung on November 11, 2026, after an earlier stop in Yuli, Hualien. Its Taitung run is scheduled to end on January 8, 2027.",
+      "translation": "臺東一場展覽回顧臺灣東部百年的鐵道旅行。花蓮到臺東的鐵路於 1926 年全線通車。展覽先在花蓮玉里展出，於 2026 年 11 月 11 日巡展至臺東。臺東場展期預定在 2027 年 1 月 8 日結束。"
+    },
+    {
+      "english": "Visitors can see a recreated train carriage and a scene of people selling boxed meals on a platform. The objects help show what a journey once felt like. A ticket could get someone from one town to another, but a meal bought along the way was also part of the trip.",
+      "translation": "參觀者可以看到重現的火車車廂和月台販售便當的場景。這些物件讓人想像以前坐火車的感受。一張車票可以把人從一個城鎮帶到另一個城鎮，而沿途買的一份便當也是旅程的一部分。"
+    },
+    {
+      "english": "The organizers also use recorded memories to tell stories about Hakka families and railway workers. They show how life along the railway changed as people moved or found work. The train carriage gives visitors something to look at. The memories give them a way to connect that object to the people who used the line.",
+      "translation": "主辦方也用記錄下來的口述回憶，講述客家家庭與鐵路工作者的故事。這些故事說明，人們移居或找到工作時，鐵路沿線的生活如何改變。車廂提供可以直接觀看的物件，口述回憶則讓參觀者把這個物件與使用這條鐵路的人聯繫起來。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "exhibition",
+      "translation": "展覽"
+    },
+    {
+      "english": "carriage",
+      "translation": "火車車廂"
+    },
+    {
+      "english": "boxed meals",
+      "translation": "便當"
+    },
+    {
+      "english": "platform",
+      "translation": "月台"
+    },
+    {
+      "english": "recorded memories",
+      "translation": "記錄下來的口述回憶"
+    }
+  ],
+  "questions": [
+    {
+      "question": "哪一項最接近主旨：紀念鐵路百年的展覽，還是介紹現行列車班次？",
+      "answer": "是紀念鐵路百年的展覽。第一段先交代展覽和日期，後兩段解釋展品與人物故事。"
+    },
+    {
+      "question": "第二段與第三段分別用什麼材料說故事？",
+      "answer": "第二段用車廂和月台便當等可見的場景，第三段加入人物的口述回憶。"
+    },
+    {
+      "question": "platform 在第二段是「月台」還是「網路平台」？哪個線索有幫助？",
+      "answer": "是「月台」。同一句談火車車廂和販售便當，描述的是鐵路旅途的場景。"
+    },
+    {
+      "question": "11 月 11 日是鐵路通車日嗎？",
+      "answer": "文中只說鐵路在 1926 年全線通車，沒有給通車的月日。11 月 11 日指 2026 年臺東場開展。"
+    }
+  ]
+}
