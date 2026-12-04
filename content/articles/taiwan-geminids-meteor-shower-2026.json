@@ -1,0 +1,72 @@
+{
+  "id": "taiwan-geminids-meteor-shower-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "雙子座流星雨預計 12 月 14 日晚間達高峰",
+  "titleEn": "Geminid meteor shower expected to peak over Taiwan on December 14",
+  "source": {
+    "outlet": "臺北市立天文科學教育館",
+    "title": "十二月雙子座流星雨極大登場，平安夜迎最大滿月！",
+    "url": "https://www.gov.taipei/News_Content.aspx?n=F0DDAF49B89E9413&s=E640246027578C04&sms=72544237BBE4C5F6",
+    "publishedAt": "2026-12-03",
+    "accessedAt": "2026-12-04",
+    "eventDate": "2026-12-14",
+    "rewrittenAt": "2026-12-04"
+  },
+  "background": "建議先讀本篇。把預報時間和看得到流星的條件分開；12 月 3 日是公告日，12 月 14 日是臺灣時間預測的極大期。",
+  "paragraphs": [
+    {
+      "english": "The Taipei Astronomical Museum expects the Geminid meteor shower to peak at about 10 p.m. on December 14, Taiwan time. The Moon is expected to set at around nine, before the peak. That should make it easier to see meteors, as long as clouds do not block the view.",
+      "translation": "臺北天文館預測，雙子座流星雨將於臺灣時間 12 月 14 日晚間約 10 點達到高峰。月亮預計約 9 點落下，早於高峰。只要雲層沒有遮住天空，月落後應該更容易看見流星。"
+    },
+    {
+      "english": "The museum gives a peak estimate of up to 150 meteors per hour under ideal conditions. That number is not a promise to anyone watching from a backyard. A bright street or a narrow view between buildings can make many of the meteors hard to see.",
+      "translation": "天文館估計，在理想條件下，極大期的每小時天頂流星出現率可達 150 顆。這不代表在自家院子裡一定看得到這麼多。路燈太亮，或只能從建築物之間看到一小片天空，都可能讓許多流星難以看見。"
+    },
+    {
+      "english": "For a better chance, find a dark place where you can see a large part of the sky. The meteors appear to come from the direction of Gemini, but they can show up far from it. There is no need to keep your eyes fixed on one small patch of sky.",
+      "translation": "想提高看見流星的機會，可以找一處昏暗、視野開闊的地方。流星看似從雙子座的方向而來，卻也可能出現在離它很遠的地方。不必一直盯著同一小片天空。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "meteor shower",
+      "translation": "流星雨"
+    },
+    {
+      "english": "peak",
+      "translation": "達到高峰；高峰"
+    },
+    {
+      "english": "set",
+      "translation": "（日、月）落下"
+    },
+    {
+      "english": "ideal conditions",
+      "translation": "理想條件"
+    },
+    {
+      "english": "patch",
+      "translation": "一小片"
+    }
+  ],
+  "questions": [
+    {
+      "question": "第一段主要是在宣布活動已經發生，還是在提供預報？找出一句線索。",
+      "answer": "是在提供預報。expects ... to peak 表示預計達到高峰，並非在報告已觀測到的結果。"
+    },
+    {
+      "question": "第二段怎麼補充第一段？為何提到街燈和建築物？",
+      "answer": "第一段說何時可能最好看；第二段提醒預報的數量有條件。街燈與受限的視野是實際看不到同樣數量的例子。"
+    },
+    {
+      "question": "The Moon is expected to set 裡的 set 是什麼意思？哪個詞幫你判斷？",
+      "answer": "是「落下」。主詞是 The Moon，後面還有時間，指的是月落，不是設定某項東西。"
+    },
+    {
+      "question": "如果用望遠鏡只盯著雙子座附近的一小片天空，依本文會錯過什麼？",
+      "answer": "可能錯過在雙子座以外出現的流星。第三段說流星看似從雙子座而來，但在天空其他地方也看得到。"
+    }
+  ]
+}
