@@ -1,0 +1,68 @@
+{
+  "id": "taichung-poinsettia-bracts-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "聖誕紅的紅色不是花瓣",
+  "titleEn": "Why poinsettias look red",
+  "source": {
+    "outlet": "國立自然科學博物館",
+    "title": "650盆聖誕紅華麗變裝！科博館《聖誕・紅妝花展》12/3繽紛登場",
+    "url": "https://www.nmns.edu.tw/ch/information/news/News-002804/",
+    "publishedAt": "2026-12-03",
+    "accessedAt": "2026-12-08",
+    "eventDate": "2026-12-03",
+    "rewrittenAt": "2026-12-08"
+  },
+  "background": "建議先讀這篇。從第一眼的印象找出文章翻轉的觀念，再用位置線索猜生字。臺中科博館於 12 月 3 日發布消息，花展也在當天開展。",
+  "paragraphs": [
+    {
+      "english": "A winter show opened at the National Museum of Natural Science in Taichung on December 3. The museum used about 650 poinsettias in the display. Some plants were red, while others were pink or white. At first glance, the bright parts look like large petals. Look closer and the plant tells a different story.",
+      "translation": "臺中的國立自然科學博物館在 12 月 3 日開展冬季花展。館方用約 650 盆聖誕紅布置展場。有些植株是紅色，有些則是粉紅色或白色。乍看之下，鮮豔的部分很像大片花瓣。走近仔細看，就會發現並非如此。"
+    },
+    {
+      "english": "The colorful parts are bracts. These are leaves that have changed in form. To find the true flowers, look at the center of the plant. The flowers are so small that you can miss them if you only look at the bright leaves.",
+      "translation": "鮮豔的部分是苞葉，也就是形態已改變的葉片。要找真正的花，可以往植株中央看。花很小，如果只盯著鮮豔的葉片，很容易錯過。"
+    },
+    {
+      "english": "Light helps explain the change. Poinsettias can develop color as the nights grow longer. The final color also depends on the variety. That is why a pink plant at the show need not be a red one that has not finished changing. The show lets visitors compare these differences in one place.",
+      "translation": "光照能解釋這個變化的一部分。夜晚變長時，聖誕紅的苞葉會逐漸出現色彩，最後呈現的顏色也取決於品種。因此，展場上一株粉紅色的聖誕紅，不一定是還沒完全變紅的植株。參觀者可以在同一個地方比較這些差異。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "poinsettias",
+      "translation": "聖誕紅"
+    },
+    {
+      "english": "at first glance",
+      "translation": "乍看之下"
+    },
+    {
+      "english": "bracts",
+      "translation": "苞葉"
+    },
+    {
+      "english": "variety",
+      "translation": "品種"
+    }
+  ],
+  "questions": [
+    {
+      "question": "全文主旨是在介紹展場布置，還是在說明聖誕紅的顏色從哪裡來？",
+      "answer": "主要說明聖誕紅鮮豔的部位是苞葉，並用花展讓讀者理解這個差別。"
+    },
+    {
+      "question": "第二段怎麼回應第一段提到的 large petals？",
+      "answer": "第二段指出那是苞葉，不是大片花瓣，並告訴讀者真正的花在中央。"
+    },
+    {
+      "question": "第二段的 miss them 是「想念它們」還是「沒注意到它們」？根據什麼？",
+      "answer": "是「沒注意到它們」。前面說真正的花很小，後面說只看鮮豔的葉子就可能錯過。"
+    },
+    {
+      "question": "看到粉紅色的聖誕紅，能推斷它只是還沒變紅嗎？",
+      "answer": "不能。第三段指出顏色也受品種影響，粉紅色可能是該品種的表現。"
+    }
+  ]
+}

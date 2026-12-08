@@ -1,0 +1,68 @@
+{
+  "id": "harvard-ordovician-fossils-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "古海洋化石留下哪些線索？",
+  "titleEn": "What sea fossils can hide",
+  "source": {
+    "outlet": "Harvard Museum of Natural History",
+    "title": "Ordovician Oceans: Fossil Ancestors from the Deep Springs to Life at the Harvard Museum of Natural History on December 10",
+    "url": "https://www.hmnh.harvard.edu/news/2026/11/ordovician-oceans-fossil-ancestors-deep-springs-life-harvard-museum-natural-history",
+    "publishedAt": "2026-11-30",
+    "accessedAt": "2026-12-08",
+    "eventDate": "2026-12-10",
+    "rewrittenAt": "2026-12-08"
+  },
+  "background": "建議接著讀這篇，也能獨立閱讀。目標是從例子找證據，分清「沒找到」和「不存在」。哈佛自然史博物館 11 月 30 日發布消息，展覽預定 12 月 10 日對外開放。",
+  "paragraphs": [
+    {
+      "english": "A new fossil exhibition is set to open at the Harvard Museum of Natural History on December 10. It looks at life in the sea during a period called the Ordovician. Many of the specimens come from rocks near Zagora, Morocco. They help show why one fossil site can change our picture of the past.",
+      "translation": "哈佛自然史博物館預定在 12 月 10 日推出一場化石展。展覽介紹奧陶紀的海洋生物。許多標本來自摩洛哥札古拉附近的岩層。它們能說明，為什麼一處化石地點就可能改變我們對過去的認識。"
+    },
+    {
+      "english": "Hard parts, such as shells, are more likely to survive as fossils than soft parts. The rocks near Zagora are unusual because they preserve some soft parts as well. The museum plans to show a fossil that even records the brain of a trilobite, a small animal that lived in the sea. A shell alone could not show that feature.",
+      "translation": "外殼等較硬的部位比柔軟組織更有機會成為化石。札古拉附近的岩層很特別，因為也保存了一些柔軟組織。館方計畫展出一件甚至留下三葉蟲腦部痕跡的化石；三葉蟲是生活在海中的動物。光看外殼，無法看出這個構造。"
+    },
+    {
+      "english": "A site without such fossils might seem to have had fewer kinds of animals. But that is not the only explanation. Some animals may have lived there without leaving much behind. Comparing different sites helps researchers tell the difference between the creatures that lived there and the traces that happened to survive.",
+      "translation": "在沒有這類化石的地點，看起來可能只有較少種類的動物。但這不一定是唯一的解釋。有些動物也許曾在當地生活，卻沒有留下多少痕跡。研究人員比較不同地點，才能判斷哪些是曾在那裡生活的生物，哪些是碰巧保存下來的痕跡。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "specimens",
+      "translation": "標本"
+    },
+    {
+      "english": "preserve",
+      "translation": "保存"
+    },
+    {
+      "english": "trilobite",
+      "translation": "三葉蟲"
+    },
+    {
+      "english": "traces",
+      "translation": "痕跡"
+    }
+  ],
+  "questions": [
+    {
+      "question": "全文主要說明如何安排參觀，還是為什麼保存下來的化石會影響我們對古海洋的理解？",
+      "answer": "重點是化石保存的差異如何影響對古海洋的理解，展訊是切入點。"
+    },
+    {
+      "question": "提到三葉蟲的腦部痕跡，是為了支持第二段的哪個說法？",
+      "answer": "說明這處岩層除了較硬的部位，也能保存一些柔軟組織的痕跡。"
+    },
+    {
+      "question": "最後一段的 traces 指活著的動物，還是牠們留下的證據？",
+      "answer": "指留下來的痕跡或證據。前句的 leaving much behind 和後面的 happened to survive 都是線索。"
+    },
+    {
+      "question": "如果另一處只找到外殼，能確定當時沒有柔軟身體的動物嗎？",
+      "answer": "不能。牠們可能曾存在，但較不容易留下可被發現的化石。"
+    }
+  ]
+}
