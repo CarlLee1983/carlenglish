@@ -1,0 +1,72 @@
+{
+  "id": "london-natural-history-museum-childrens-gallery-funding-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "倫敦自然史博物館籌設兒童展廳",
+  "titleEn": "London museum secures funding for first children's gallery",
+  "source": {
+    "outlet": "Natural History Museum, London",
+    "title": "The Natural History Museum secures £5.8 million funding boost as NHM150 transformation gathers pace",
+    "url": "https://www.nhm.ac.uk/press-office/press-releases/the-natural-history-museum-secures-p5-8-million-funding-boost-as0.html",
+    "publishedAt": "2026-12-02",
+    "accessedAt": "2026-12-04",
+    "eventDate": "2026-12-02",
+    "rewrittenAt": "2026-12-04"
+  },
+  "background": "建議第二篇讀。練習把金額、用途和進度配對。12 月 2 日是博物館公開宣布經費的日期，不是兒童展廳開幕日；展廳預定 2027 年開放。",
+  "paragraphs": [
+    {
+      "english": "London's Natural History Museum plans to open its first children's gallery in 2027. On December 2, the museum announced a £5 million commitment from the Clore Duffield Foundation. That money supports a space for young children and their families to explore the natural world.",
+      "translation": "倫敦自然史博物館計畫於 2027 年開放館內第一座兒童專屬展廳。博物館在 12 月 2 日宣布，克洛爾達菲爾德基金會承諾提供 500 萬英鎊。這筆經費將支持打造一個讓幼童和家人探索自然的空間。"
+    },
+    {
+      "english": "The museum also received £800,000 from the National Lottery Heritage Fund. This money is for planning changes to the museum's western galleries, a separate project. It will help the museum prepare a later application for a £10 million grant. That larger grant has not been awarded.",
+      "translation": "博物館也獲得英國國家彩券文化資產基金 80 萬英鎊。這筆錢用於規劃西側展廳改造，是另一項計畫，將協助博物館準備日後提出的 1,000 萬英鎊補助申請。這筆較大的補助尚未核定。"
+    },
+    {
+      "english": "Together, the two announcements describe £5.8 million in support, but the amounts serve different purposes. The £5 million backs the children's gallery. The £800,000 pays for planning another project. A reader should keep the £10 million separate: it is the amount the museum hopes to apply for later.",
+      "translation": "兩項公告合計涉及 580 萬英鎊的支持，但用途不同。500 萬英鎊支持兒童展廳，80 萬英鎊支付另一項計畫的前期規劃。1,000 萬英鎊要另外看：那是博物館打算日後申請的金額。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "gallery",
+      "translation": "展廳"
+    },
+    {
+      "english": "commitment",
+      "translation": "承諾（本文指承諾出資）"
+    },
+    {
+      "english": "application",
+      "translation": "申請"
+    },
+    {
+      "english": "grant",
+      "translation": "補助款"
+    },
+    {
+      "english": "backs",
+      "translation": "支持；為……提供資金"
+    }
+  ],
+  "questions": [
+    {
+      "question": "第一段的 2027 和 December 2 分別指什麼？",
+      "answer": "2027 是兒童展廳預定開放的年份，December 2 是博物館宣布經費的日期。"
+    },
+    {
+      "question": "第二段在介紹第一段展廳的追加費用，還是另一項計畫？哪幾個詞最直接？",
+      "answer": "是另一項計畫。a separate project 明確指出這是西側展廳改造，跟兒童展廳分開。"
+    },
+    {
+      "question": "The £5 million backs the children's gallery 裡，backs 是「位於後方」還是「提供支持」？如何判斷？",
+      "answer": "是「提供支持」。句子的主詞是經費，前文也已交代基金會承諾出資。"
+    },
+    {
+      "question": "如果把公告中的三個金額加成 1,580 萬英鎊，寫成博物館已獲支持，哪一步錯了？",
+      "answer": "1,000 萬英鎊是將來想申請的金額，尚未核定，不能加到這次宣布的 580 萬英鎊裡。"
+    }
+  ]
+}
