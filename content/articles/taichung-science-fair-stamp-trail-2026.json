@@ -1,0 +1,68 @@
+{
+  "id": "taichung-science-fair-stamp-trail-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "科博館科普展怎麼集章？",
+  "titleEn": "A stamp trail at a science fair",
+  "source": {
+    "outlet": "國立自然科學博物館",
+    "title": "12/12-13「核安總動員 科技樂無限」原子能科技科普展",
+    "url": "https://www.nmns.edu.tw/ch/information/news/News-002809/",
+    "publishedAt": "2026-12-10",
+    "eventDate": "2026-12-12",
+    "accessedAt": "2026-12-11",
+    "rewrittenAt": "2026-12-11"
+  },
+  "background": "建議先讀這篇。讀活動公告時，分清楚基本資訊、兌換條件和附帶限制。科博館在 12 月 10 日公告，活動預定 12 月 12 至 13 日舉行。",
+  "paragraphs": [
+    {
+      "english": "A science fair is scheduled for December 12 and 13 at the National Museum of Natural Science in Taichung. It will take place outside the Life Science Hall, not inside one of the galleries. The event runs from nine in the morning to five in the afternoon on both days. The museum says taking part is free.",
+      "translation": "臺中的國立自然科學博物館預定在 12 月 12 日和 13 日舉辦科普展。地點在生命科學廳前的戶外空間，不在室內展廳。兩天的活動時間都是上午九點到下午五點，館方表示可免費參加。"
+    },
+    {
+      "english": "The fair introduces uses of nuclear science through activities at different booths. Visitors can collect stamps as they take part. Six stamps qualify a visitor for a small gift. The museum says the gifts are limited, so even someone with six stamps may arrive at the gift desk after they are gone.",
+      "translation": "科普展透過不同攤位的活動介紹核能科技的應用。參觀者可以一邊參與、一邊集章。集滿六個章就符合兌換小禮物的條件。館方提醒禮物數量有限，所以即使集滿六個章，到兌換處時也可能已經送完。"
+    },
+    {
+      "english": "A reader can use the notice to make two plans. One is to visit a booth and learn about its topic. The other is to collect enough stamps to try for a gift. The gift may run out. That does not change the location, hours, or purpose of the fair.",
+      "translation": "讀完公告，可以做兩種安排。一種是去一個攤位看看，了解它介紹的主題；另一種是集滿章，試著換一份禮物。禮物可能換完，但活動的地點、時間和目的並不因此改變。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "scheduled",
+      "translation": "預定舉行"
+    },
+    {
+      "english": "booths",
+      "translation": "攤位"
+    },
+    {
+      "english": "qualify",
+      "translation": "符合資格"
+    },
+    {
+      "english": "run out",
+      "translation": "用完、送完"
+    }
+  ],
+  "questions": [
+    {
+      "question": "文章主要在說如何取得免費禮物，還是在說明如何讀懂這場科普展的公告？",
+      "answer": "是後者。文章把活動的時間、地點和內容，與另有條件的集章兌換分開。"
+    },
+    {
+      "question": "第二段比第一段多說了哪一類資訊？",
+      "answer": "第一段說何時、何地以及是否免費；第二段說可以做什麼，以及集章的兌換條件與限制。"
+    },
+    {
+      "question": "第二段的 qualify 是什麼意思？哪裡看得出它不等於『保證拿到』？",
+      "answer": "是符合兌換資格。館方說禮物數量有限，即使有六個章仍可能換不到。"
+    },
+    {
+      "question": "如果孩子只想看一個攤位，從公告能推論他也必須集滿六個章嗎？",
+      "answer": "不能。六個章是換禮物的條件，不是參加科普展的條件。"
+    }
+  ]
+}
