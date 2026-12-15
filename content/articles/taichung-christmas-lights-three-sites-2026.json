@@ -1,0 +1,68 @@
+{
+  "id": "taichung-christmas-lights-three-sites-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "台中耶誕燈區在哪裡？",
+  "titleEn": "Three stops for Taichung's Christmas lights",
+  "source": {
+    "outlet": "臺中市政府新聞局",
+    "title": "台中耶誕嘉年華17公尺耶誕樹點燈！盧市長：7年吸引約650萬人次　為舊城區創造約70億元經濟效益",
+    "url": "https://www.taichung.gov.tw/3431814/post",
+    "publishedAt": "2026-12-14",
+    "eventDate": "2026-12-14",
+    "accessedAt": "2026-12-15",
+    "rewrittenAt": "2026-12-15"
+  },
+  "background": "建議先讀這篇。練習把地點、景物與時間配對，並從描述猜詞。市府在 12 月 14 日發布開幕消息。本文不是即時活動公告。",
+  "paragraphs": [
+    {
+      "english": "Taichung opened its Christmas carnival on December 14. At the square in front of the old train station, people counted down before the city switched on the lights of a 17-meter Christmas tree. The station square is only one of three places with displays. The other two are by the water.",
+      "translation": "台中耶誕嘉年華於 12 月 14 日開幕。在舊火車站前廣場，大家一起倒數，市府隨後點亮一棵 17 公尺高的耶誕樹。站前廣場只是三個展區之一，另外兩處都在水岸。"
+    },
+    {
+      "english": "At Luchuan, golden stars light up the waterfront, the area right beside the water. The Liuchuan site has a different look. There, a castle and large glowing roses are part of the display. The two names look almost the same in English, but they are not the same place.",
+      "translation": "在綠川，金色星形燈飾照亮緊鄰水面的河岸。柳川展區則是另一番景象，有城堡和巨大的發光玫瑰。這兩個地名的英文拼法很像，但並不是同一個地方。"
+    },
+    {
+      "english": "The city says the three sites will light up each evening through January 3. That tells visitors when the festival lights are on, not which site has each display. Someone looking for the roses should check the place as well as the date.",
+      "translation": "市府表示，三個展區每晚亮燈，持續到 1 月 3 日。這告訴遊客燈飾什麼時候會亮，卻沒告訴他們各個造景在哪裡。想看玫瑰的人除了查日期，也要確認地點。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "counted down",
+      "translation": "倒數"
+    },
+    {
+      "english": "switched on",
+      "translation": "打開；本文指點亮"
+    },
+    {
+      "english": "waterfront",
+      "translation": "水岸"
+    },
+    {
+      "english": "glowing",
+      "translation": "正在發光的"
+    }
+  ],
+  "questions": [
+    {
+      "question": "全文主要在介紹開幕倒數，還是在說明怎麼分辨三個燈區？",
+      "answer": "在說明怎麼分辨三個燈區。倒數是開幕細節，後面還比較地點與各處的造景。"
+    },
+    {
+      "question": "第二段怎麼接續第一段提到的 the other two？",
+      "answer": "第一段說還有兩個水岸燈區，第二段用星形燈飾、城堡與玫瑰區分綠川和柳川。"
+    },
+    {
+      "question": "不查字典，第二段哪幾個字能幫你猜出 waterfront 的意思？",
+      "answer": "緊接的 the area right beside the water 說明是緊鄰水的區域，也就是水岸。"
+    },
+    {
+      "question": "朋友知道 12 月 20 日可以賞燈，卻只想看發光玫瑰。還要提醒他注意什麼？",
+      "answer": "要去柳川，而不是綠川或舊站前廣場。日期只能判斷何時有燈，不能判斷各處有什麼。"
+    }
+  ]
+}
