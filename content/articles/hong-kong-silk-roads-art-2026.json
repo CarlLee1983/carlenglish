@@ -1,0 +1,68 @@
+{
+  "id": "hong-kong-silk-roads-art-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "從佛像看絲路上的交流",
+  "titleEn": "What Buddhist art can tell us about the Silk Roads",
+  "source": {
+    "outlet": "香港故宮文化博物館",
+    "title": "Hong Kong Palace Museum New Special Exhibition “GS Charity Foundation Presents: Cultural Exchange and Buddhist Art along the Silk Roads” Opens 11 December 2026",
+    "url": "https://www.hkpm.org.hk/en/about/press-release/hong-kong-palace-museum-new-special-exhibition-gs-charity-foundation-presents-cultural-exchange-and-buddhist-art-along-the-silk-roads-opens-11-december-2026",
+    "publishedAt": "2026-12-10",
+    "eventDate": "2026-12-11",
+    "accessedAt": "2026-12-15",
+    "rewrittenAt": "2026-12-15"
+  },
+  "background": "建議第二篇，也可獨立讀。練習分清段落提出的想法、用來支持的例子，以及例子不能證明的事。館方在 12 月 10 日公布消息並舉行開幕儀式，12 月 11 日正式對外開放。",
+  "paragraphs": [
+    {
+      "english": "An exhibition at the Hong Kong Palace Museum opened to the public on December 11. It brings together about 150 works of Buddhist art. The show uses these objects to explore how ideas moved along the Silk Roads. These were many connected routes, both over land and across water, rather than a single road.",
+      "translation": "香港故宮文化博物館的一場展覽於 12 月 11 日對外開放，展出約 150 件佛教藝術品。展覽透過這些作品探討觀念如何沿著絲路傳播。絲路並非一條道路，而是許多相連的陸路與海路。"
+    },
+    {
+      "english": "The museum points to a statue from an ancient region called Gandhara. Look at the clothing: it hangs in folds. That detail is one clue the museum uses to explain how the statue draws on more than one tradition. Its Buddhist subject and the way the artist shaped the clothing tell different parts of the story.",
+      "translation": "館方舉了一尊來自古代犍陀羅地區的雕像為例。看它的衣服：垂下來的衣料有一道道褶皺。這是館方用來說明雕像融合不只一種藝術傳統的線索之一。雕像的佛教題材、藝術家塑造衣料的方式，各說明了不同的事。"
+    },
+    {
+      "english": "A statue can show that people used ideas from different places. It cannot tell us which traveler first brought an idea to a town. To follow the bigger story, visitors can compare several works and read where each one came from.",
+      "translation": "一尊雕像可以讓我們看出，人們採用了不同地方的觀念。但它無法告訴我們，最先把某個觀念帶到一座城鎮的是哪位旅人。想了解更完整的脈絡，參觀者可以比較幾件作品，查讀每一件的來處。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "routes",
+      "translation": "路線"
+    },
+    {
+      "english": "folds",
+      "translation": "褶皺"
+    },
+    {
+      "english": "clue",
+      "translation": "線索"
+    },
+    {
+      "english": "draws on",
+      "translation": "借鏡、取材自"
+    }
+  ],
+  "questions": [
+    {
+      "question": "文章主旨是介紹絲路的交通方向，還是說明如何從展品看出文化交流？",
+      "answer": "後者。第一段介紹路線是為了說明觀念如何流動，第二、三段談如何從作品找線索。"
+    },
+    {
+      "question": "第二段的雕像，怎麼支持第一段說的 ideas moved？",
+      "answer": "同一尊雕像既有佛教題材，也從不同藝術傳統取材。衣料造型是館方拿來解釋這種交流的一個線索。"
+    },
+    {
+      "question": "在 one clue the museum uses 這裡，clue 比較像完整答案還是幫助判斷的線索？你怎麼知道？",
+      "answer": "是幫助判斷的線索。文章說 one clue，表示它只是一項證據；後文也說單件作品有無法回答的問題。"
+    },
+    {
+      "question": "只靠看到一尊有這種衣褶的雕像，能不能指出最早把這個做法帶進城的人？",
+      "answer": "不能。造型可以提示不同傳統曾交流，但沒有提供某位旅人的身分或確切傳播經過。"
+    }
+  ]
+}
