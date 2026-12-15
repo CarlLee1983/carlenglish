@@ -1,0 +1,68 @@
+{
+  "id": "roman-first-images-galactic-center-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "羅曼望遠鏡的首批影像能告訴我們什麼？",
+  "titleEn": "What Roman's first images can show",
+  "source": {
+    "outlet": "NASA Science（APOD）",
+    "title": "Toward the Galactic Center with Roman",
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+    "publishedAt": "2026-12-10",
+    "eventDate": "2026-12-07",
+    "accessedAt": "2026-12-11",
+    "rewrittenAt": "2026-12-11"
+  },
+  "background": "建議第二篇，也可獨立閱讀。練習用時間和動詞辨認已公布的影像、未來的觀測，以及還不知道的結果。NASA 在 12 月 7 日公開首批影像，APOD 於 12 月 10 日介紹其中一張。",
+  "paragraphs": [
+    {
+      "english": "NASA shared the first images from the Roman Space Telescope on December 7. One shows a crowded field near the center of the Milky Way. The full image combines 28 views and shows about 300 million stars. The picture came from an early period when the team was checking how the telescope worked.",
+      "translation": "NASA 在 12 月 7 日公開羅曼太空望遠鏡的首批影像。其中一張拍的是銀河系中心附近、恆星密集的區域。完整影像由 28 個視野拼接而成，約有三億顆恆星。團隊是在早期檢查望遠鏡運作的階段拍下這張影像。"
+    },
+    {
+      "english": "Roman can see a large patch of sky at once. In a later survey, researchers will look at part of this region again and again. The researchers can then compare when particular stars look brighter or dimmer. A small change in light can give them a reason to look more closely for a planet beyond our solar system.",
+      "translation": "羅曼能一次看見大片天空。後續巡測會反覆觀測這片區域的一部分。研究人員可以比較特定恆星何時變亮或變暗。光線的一點變化，可能讓他們有理由進一步尋找太陽系外的行星。"
+    },
+    {
+      "english": "The image already shows stars in this part of the Milky Way. It does not tell us how many planets the later survey will find. That answer will depend on what changes researchers see in later observations and what they can confirm.",
+      "translation": "這張影像已經呈現銀河系這個區域的恆星。它還不能告訴我們後續巡測會發現多少行星。答案要看研究人員在之後的觀測中看見哪些變化，以及能確認哪些結果。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "crowded",
+      "translation": "密集的"
+    },
+    {
+      "english": "field",
+      "translation": "觀測星區"
+    },
+    {
+      "english": "survey",
+      "translation": "巡測"
+    },
+    {
+      "english": "dimmer",
+      "translation": "較暗的"
+    }
+  ],
+  "questions": [
+    {
+      "question": "全文主旨比較接近『望遠鏡已找到許多新行星』，還是『首批影像說明未來可以怎麼搜尋』？",
+      "answer": "是後者。已公開的是星區影像；發現和確認行星還要靠後續觀測。"
+    },
+    {
+      "question": "第一段公布的影像，跟第二段計畫反覆觀測的範圍有什麼關係？",
+      "answer": "第一段的完整影像由 28 個視野拼成；第二段說，後續會反覆觀測其中一部分，比較恆星亮度。"
+    },
+    {
+      "question": "第二段的 dimmer 可以從哪一個詞猜出來？",
+      "answer": "從 brighter or dimmer 的對照可猜出 dimmer 表示較暗、亮度較低。"
+    },
+    {
+      "question": "如果把 300 million stars 寫成「已確認三億顆行星」，錯在哪裡？",
+      "answer": "三億指的是整張拼接影像裡的恆星，不是已確認的行星。後續巡測會找到多少行星，現在還不知道。"
+    }
+  ]
+}
