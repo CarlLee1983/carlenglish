@@ -1,0 +1,68 @@
+{
+  "id": "taichung-science-museum-new-year-admission-2027",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "科博館元旦免費開放哪些地方？",
+  "titleEn": "Taichung science museum to offer free entry on New Year's Day",
+  "source": {
+    "outlet": "國立自然科學博物館",
+    "title": "科博館41週年館慶當天免費入館 必可飛與太空劇場同推年度新片",
+    "url": "https://www.nmns.edu.tw/ch/information/news/News-002815/",
+    "publishedAt": "2026-12-16",
+    "eventDate": "2027-01-01",
+    "accessedAt": "2026-12-18",
+    "rewrittenAt": "2026-12-18"
+  },
+  "background": "建議先讀這篇，練習在活動公告裡找出優惠的日期、適用對象與例外。館方在 12 月 16 日公布隔年元旦的活動，不是宣布恢復每週免費。",
+  "paragraphs": [
+    {
+      "english": "A family planning a New Year's Day trip to Taichung can put the science museum on its list. In a December 16 notice, the museum said admission would be free on January 1, 2027. The offer marks 41 years since the museum opened.",
+      "translation": "計畫元旦去台中玩的一家人，可以把科博館排進行程。館方在 12 月 16 日的公告表示，2027 年 1 月 1 日將開放免費入館。這項優惠是為了慶祝科博館開館 41 週年。"
+    },
+    {
+      "english": "The offer covers the exhibition halls, the botanical garden and the science center. It also applies to three sites run by the museum, including the 921 Earthquake Museum. But there are exceptions: the theaters and the earthquake experience platform are not part of the offer.",
+      "translation": "優惠適用於展示場、植物園及科學中心，也適用於館方管轄的三處園區，包括 921 地震教育園區。不過也有例外：劇場和地震體驗平台不在優惠範圍內。"
+    },
+    {
+      "english": "The museum had offered free Friday afternoons at its exhibition halls in 2026. That program ends with the year. A visitor planning to go on a Friday later in January should not count on free entry just because the museum used to offer it.",
+      "translation": "科博館在 2026 年曾開放每週五下午免費參觀展示場。這項措施到當年年底就結束了。若遊客想在一月稍晚的某個週五前往，不能因為以前有這項優惠，就以為那天也可以免費入館。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "admission",
+      "translation": "入場；這裡指入館"
+    },
+    {
+      "english": "covers",
+      "translation": "涵蓋、適用於"
+    },
+    {
+      "english": "exceptions",
+      "translation": "例外"
+    },
+    {
+      "english": "count on",
+      "translation": "指望、預期"
+    }
+  ],
+  "questions": [
+    {
+      "question": "這篇主要說明哪個日子的優惠？是哪一天宣布的？",
+      "answer": "優惠是 2027 年 1 月 1 日，館方於 2026 年 12 月 16 日發布公告。"
+    },
+    {
+      "question": "第二段怎麼補充第一段的 free admission？",
+      "answer": "它先說哪些地方免費，再指出劇場和地震體驗平台不在優惠內。"
+    },
+    {
+      "question": "從冒號後面的話，怎麼猜出 exceptions 是什麼意思？",
+      "answer": "冒號後列的是不在優惠範圍內的項目，所以是「例外」。"
+    },
+    {
+      "question": "朋友看到元旦免費，就打算一月的每個週五都免費進展示場。他漏讀了什麼？",
+      "answer": "元旦優惠只有一天，2026 年的週五下午方案已在年底結束。"
+    }
+  ]
+}
