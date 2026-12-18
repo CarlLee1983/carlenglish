@@ -1,0 +1,68 @@
+{
+  "id": "metop-sg-b1-weather-observations-2026",
+  "track": "news",
+  "stage": "N2",
+  "origin": "rewrite",
+  "title": "氣象衛星怎麼幫忙預報？",
+  "titleEn": "What can a weather satellite tell us?",
+  "source": {
+    "outlet": "European Space Agency",
+    "title": "MetOp-SG-B1 ready for launch",
+    "url": "https://www.esa.int/media/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/metop-sg-b1-ready-for-launch",
+    "publishedAt": "2026-12-17",
+    "eventDate": "2026-12-18",
+    "accessedAt": "2026-12-18",
+    "rewrittenAt": "2026-12-18"
+  },
+  "background": "建議第二篇讀。從兩個例子找出衛星資料怎麼用，並分辨發射預告、預定用途與實際成果。事件日期採 UTC 的預定發射日期；法屬圭亞那當地是 12 月 17 日。本文依發射前公告編寫，不是任務結果報導。",
+  "paragraphs": [
+    {
+      "english": "Before a weather forecast appears on a phone, scientists need information about what is happening now. A new European weather satellite, MetOp-SG-B1, was designed to collect some of that information. In a December 17 update, the European Space Agency said its launch was scheduled for the following day in Europe.",
+      "translation": "手機顯示天氣預報之前，科學家需要先知道目前的天氣狀況。歐洲的新氣象衛星 MetOp-SG-B1，就是為了蒐集一部分這類資訊而設計。歐洲太空總署在 12 月 17 日的更新中表示，依歐洲時間，預計隔天發射。"
+    },
+    {
+      "english": "The satellite carries tools for taking different measurements. One can help scientists work out which way the wind is blowing over the ocean. Another can help them track precipitation, such as rain and snow. These measurements give forecasting models information about places that are hard to observe from the ground.",
+      "translation": "這顆衛星搭載多種觀測儀器。其一能協助科學家判斷海面上方的風向。另一項能協助追蹤降水，例如雨和雪。這些觀測資料能讓預報模型掌握地面不易觀測的區域。"
+    },
+    {
+      "english": "The measurements tell scientists about current conditions, not exactly what tomorrow will bring. Forecasting models use the data to estimate how the weather will change. And an announcement made before a launch does not show that the satellite has reached orbit or started sending useful measurements.",
+      "translation": "觀測資料告訴科學家目前的狀況，不能確切告訴他們明天會怎樣。預報模型會使用這些資料，推估天氣將如何變化。而發射前的公告無法證明衛星已進入軌道，或已開始傳回有用的觀測資料。"
+    }
+  ],
+  "glossary": [
+    {
+      "english": "forecast",
+      "translation": "預報"
+    },
+    {
+      "english": "scheduled",
+      "translation": "已排定、預計"
+    },
+    {
+      "english": "precipitation",
+      "translation": "降水"
+    },
+    {
+      "english": "estimate",
+      "translation": "推估"
+    }
+  ],
+  "questions": [
+    {
+      "question": "文章主要是在解釋火箭怎麼飛，還是氣象衛星的資料怎麼幫上忙？",
+      "answer": "在解釋衛星量測風與降水等資訊，讓預報模型有資料可用。火箭發射只交代背景。"
+    },
+    {
+      "question": "第三段怎麼接續第二段的風向和降水例子？",
+      "answer": "第二段說能量到什麼，第三段區分這些當下的觀測與模型估算的未來。"
+    },
+    {
+      "question": "第二段用什麼線索解釋 precipitation？",
+      "answer": "such as 後面舉出 rain and snow（雨和雪），讓讀者知道這裡指降水。"
+    },
+    {
+      "question": "如果只有這則公告，能不能說 B1 已經在傳送觀測資料？哪個詞幫你判斷？",
+      "answer": "不能。scheduled 表示排定的發射計畫，不表示發射、入軌或運作已經成功。"
+    }
+  ]
+}
